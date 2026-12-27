@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-label="Your journey: Learn, Build, Share, Lead">
+  <text x="2" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#6E6E75">Your journey</text>
+  <text x="2" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.8">
+    <tspan fill="#141414">Start with one session.</tspan>
+    <tspan fill="#6E6E75"> See how far it goes.</tspan>
+  </text>
+  
+    <g transform="translate(0, 72)">
+      <rect x="0.5" y="0.5" width="215" height="207" rx="22" fill="#F3F7FE" stroke="#DBE6F7" stroke-width="1"/>
+      <rect x="10" y="10" width="196" height="76" rx="14" fill="#D9E7FD"/>
+      <g transform="translate(85, 25)"><clipPath id="m-tile-light-0"><rect width="46" height="46" rx="12"/></clipPath><g clip-path="url(#m-tile-light-0)"><rect width="46" height="46" fill="#4285F4"/><g transform="scale(0.4600)"><path d="M50 14A36 36 0 1 1 49.9 14Z" fill="#FFFFFF"/></g></g></g>
+      <circle cx="190" cy="24" r="4" fill="#4285F4"/>
+      <text x="16" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141414">Learn</text>
+      <text x="198" y="115" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#6E6E75">1/4</text>
+      <text x="16" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">Study jams and workshops</text>
+      <text x="16" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">on Google technologies.</text>
+      <rect x="16" y="174" width="76" height="22" rx="11" fill="#D9E7FD"/>
+      <text x="54" y="189" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#174EA6">Workshops</text>
+    </g>
+    <g transform="translate(228, 72)">
+      <rect x="0.5" y="0.5" width="215" height="207" rx="22" fill="#F3F7FE" stroke="#DBE6F7" stroke-width="1"/>
+      <rect x="10" y="10" width="196" height="76" rx="14" fill="#FBDCD9"/>
+      <g transform="translate(85, 25)"><clipPath id="m-tile-light-1"><rect width="46" height="46" rx="12"/></clipPath><g clip-path="url(#m-tile-light-1)"><rect width="46" height="46" fill="#EA4335"/><g transform="scale(0.4600)"><path d="M62 16L80 34L64 50L80 66L62 84L28 50Z" fill="#FEEFC3"/></g></g></g>
+      <circle cx="190" cy="24" r="4" fill="#EA4335"/>
+      <text x="16" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141414">Build</text>
+      <text x="198" y="115" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#6E6E75">2/4</text>
+      <text x="16" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">Hackathons, sprints and</text>
+      <text x="16" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">open source campus tools.</text>
+      <rect x="16" y="174" width="76" height="22" rx="11" fill="#FBDCD9"/>
+      <text x="54" y="189" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#A50E0E">Sprints</text>
+    </g>
+    <g transform="translate(456, 72)">
+      <rect x="0.5" y="0.5" width="215" height="207" rx="22" fill="#F3F7FE" stroke="#DBE6F7" stroke-width="1"/>
+      <rect x="10" y="10" width="196" height="76" rx="14" fill="#FEEFC3"/>
+      <g transform="translate(85, 25)"><clipPath id="m-tile-light-2"><rect width="46" height="46" rx="12"/></clipPath><g clip-path="url(#m-tile-light-2)"><rect width="46" height="46" fill="#FBBC04"/><g transform="scale(0.4600)"><path d="M50 50A25 25 0 1 1 50 0.1A25 25 0 1 1 50 50A25 25 0 1 1 99.9 50A25 25 0 1 1 50 50A25 25 0 1 1 50 99.9A25 25 0 1 1 50 50A25 25 0 1 1 0.1 50A25 25 0 1 1 50 50Z" fill="#FFFFFF"/></g></g></g>
+      <circle cx="190" cy="24" r="4" fill="#FBBC04"/>
+      <text x="16" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141414">Share</text>
+      <text x="198" y="115" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#6E6E75">3/4</text>
+      <text x="16" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">Talks, demo days and</text>
+      <text x="16" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">peer code walkthroughs.</text>
+      <rect x="16" y="174" width="76" height="22" rx="11" fill="#FEEFC3"/>
+      <text x="54" y="189" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#8A5A00">Demos</text>
+    </g>
+    <g transform="translate(684, 72)">
+      <rect x="0.5" y="0.5" width="215" height="207" rx="22" fill="#F3F7FE" stroke="#DBE6F7" stroke-width="1"/>
+      <rect x="10" y="10" width="196" height="76" rx="14" fill="#D5EFDC"/>
+      <g transform="translate(85, 25)"><clipPath id="m-tile-light-3"><rect width="46" height="46" rx="12"/></clipPath><g clip-path="url(#m-tile-light-3)"><rect width="46" height="46" fill="#34A853"/><g transform="scale(0.4600)"><path d="M32 22H68A28 28 0 0 1 68 78H32A28 28 0 0 1 32 22Z" fill="#FFFFFF"/></g></g></g>
+      <circle cx="190" cy="24" r="4" fill="#34A853"/>
+      <text x="16" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141414">Lead</text>
+      <text x="198" y="115" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#6E6E75">4/4</text>
+      <text x="16" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">Run domain tracks and</text>
+      <text x="16" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57575C">mentor the next batch.</text>
+      <rect x="16" y="174" width="76" height="22" rx="11" fill="#D5EFDC"/>
+      <text x="54" y="189" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#137333">Execom</text>
+    </g>
+</svg>

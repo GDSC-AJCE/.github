@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-label="Come build with us: Visit gdgajce.vercel.app">
+  <defs>
+    <clipPath id="footer-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="255" rx="24"/>
+    </clipPath>
+    <linearGradient id="fh-sky-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9C9FB"/><stop offset="0.42" stop-color="#DBE7FB"/><stop offset="0.68" stop-color="#FDECCB"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+    <radialGradient id="fh-sun-light"><stop offset="0" stop-color="#FFF3CF"/><stop offset="0.35" stop-color="#FDD975" stop-opacity="0.75"/><stop offset="1" stop-color="#FBBC04" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fh-far-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FB2EE" stop-opacity="0.75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fh-mid-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2A79B" stop-opacity="0.68"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fh-near-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6CBD83" stop-opacity="0.72"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fh-fade-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.58"/><stop offset="82%" stop-color="#FFFFFF" stop-opacity="1"/></linearGradient>
+  </defs>
+
+  <g clip-path="url(#footer-clip-light)">
+    <rect width="900" height="256" fill="#FFFFFF"/>
+
+    <g transform="scale(0.625, 0.36)">
+      <rect width="1440" height="520" fill="url(#fh-sky-light)"/>
+      <circle cx="1010" cy="210" r="240" fill="url(#fh-sun-light)"/>
+      <path d="M0 280C120 242 200 186 320 206S520 286 640 248 820 148 940 186s190 92 300 58 150-46 200-40V520H0Z" fill="url(#fh-far-light)"/>
+      <path d="M0 324c150-58 260-62 390-18s250 50 390 0 250-64 380-22 200 34 280 8V520H0Z" fill="url(#fh-mid-light)"/>
+      <path d="M0 310c130-26 290 20 430 66s330 60 520 20 330-82 490-64V520H0Z" fill="url(#fh-near-light)"/>
+    </g>
+    <rect width="900" height="215" fill="url(#fh-fade-light)"/>
+
+    <!-- Centered CtaPanel copy with clean vertical separation -->
+    <text x="450" y="70" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#57575C">Open to all AJCE students</text>
+    <text x="450" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1.0" fill="#141414">Come build with us<tspan fill="#4285F4">.</tspan></text>
+    <text x="450" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#57575C">Visit gdgajce.vercel.app or write to dsc@amaljyothi.ac.in</text>
+
+    <!-- Tactile keycap CTA pill -->
+    <g transform="translate(345, 166)">
+      <rect x="0" y="5" width="210" height="38" rx="19" fill="#0F47A8"/>
+      <rect x="0" y="0" width="210" height="38" rx="19" fill="#1A66E8"/>
+      <text x="98" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Visit gdgajce.vercel.app</text>
+      <path d="M186 19h8m0 0-3.2-3.2m3.2 3.2-3.2 3.2" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Flanking FooterPlayground glossy capsules -->
+    <g transform="translate(26, 206) rotate(-6)">
+      <rect width="108" height="36" rx="18" fill="#0F88FF" stroke="#17171A" stroke-width="5"/>
+      <rect x="16" y="7" width="76" height="4" rx="2" fill="#4CB2FF"/>
+    </g>
+    <g transform="translate(148, 212) rotate(4)">
+      <rect width="98" height="36" rx="18" fill="#FFCC00" stroke="#17171A" stroke-width="5"/>
+      <rect x="16" y="7" width="66" height="4" rx="2" fill="#FFE54C"/>
+    </g>
+    <g transform="translate(656, 210) rotate(-4)">
+      <rect width="98" height="36" rx="18" fill="#19CC66" stroke="#17171A" stroke-width="5"/>
+      <rect x="16" y="7" width="66" height="4" rx="2" fill="#66E599"/>
+    </g>
+    <g transform="translate(768, 204) rotate(6)">
+      <rect width="108" height="36" rx="18" fill="#FF3319" stroke="#17171A" stroke-width="5"/>
+      <rect x="16" y="7" width="76" height="4" rx="2" fill="#FF7F66"/>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="255" rx="24" fill="none" stroke="#DBE6F7" stroke-width="1"/>
+</svg>
